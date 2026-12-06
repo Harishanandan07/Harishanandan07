@@ -10,7 +10,7 @@
 
 <img src="assets/h-about.svg" width="100%" alt="壱: About"/>
 
-<img align="right" src="assets/portrait.svg" width="230" alt="Sorcerer file: Harish, full-stack developer, grade special"/>
+<img align="right" src="assets/portrait.svg" width="34%" alt="Sorcerer file: Harish, full-stack developer, grade special"/>
 
 Hey, I'm **Harish**, a full-stack developer.
 
@@ -23,18 +23,21 @@ I work across the whole stack, from **React and TypeScript** on the front end to
 <img src="assets/h-work.svg" width="100%" alt="弐: Projects"/>
 
 <a href="https://github.com/Harishanandan07/mello"><img src="assets/project-1.svg" width="100%" alt="Project 01, mello STUDIO: 26 free creator tools for thumbnails, cutouts, captions and banners, running fully in the browser with on-device AI cutouts."/></a>
-<p align="center"><sub><a href="https://mello-plum.vercel.app"><b>OPEN LIVE ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/Harishanandan07/mello"><b>SOURCE</b></a></sub></p>
+<p align="center"><a href="https://mello-plum.vercel.app"><img src="assets/btn-live.svg" height="40" alt="Open live demo"/></a>&nbsp;&nbsp;<a href="https://github.com/Harishanandan07/mello"><img src="assets/btn-source.svg" height="40" alt="Source code"/></a></p>
 
 <a href="https://github.com/Harishanandan07/sentra"><img src="assets/project-2.svg" width="100%" alt="Project 02, SENTRA: caregiver dashboard for an ESP32 + MPU6050 fall-detection wearable, with SOS alerts and a demo mode."/></a>
-<p align="center"><sub><a href="https://sentra-tan.vercel.app"><b>OPEN LIVE ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/Harishanandan07/sentra"><b>SOURCE</b></a></sub></p>
+<p align="center"><a href="https://sentra-tan.vercel.app"><img src="assets/btn-live.svg" height="40" alt="Open live demo"/></a>&nbsp;&nbsp;<a href="https://github.com/Harishanandan07/sentra"><img src="assets/btn-source.svg" height="40" alt="Source code"/></a></p>
 
 <a href="https://github.com/Harishanandan07/keytosound"><img src="assets/project-3.svg" width="100%" alt="Project 03, KeyToSound: turns keystrokes into sound with React and Tone.js, backed by Spring Boot, PostgreSQL and OAuth2."/></a>
-<p align="center"><sub><a href="https://github.com/Harishanandan07/keytosound"><b>SOURCE</b></a></sub></p>
+<p align="center"><a href="https://github.com/Harishanandan07/keytosound"><img src="assets/btn-source.svg" height="40" alt="Source code"/></a></p>
 
 <a href="https://github.com/Harishanandan07/reddit_redefine"><img src="assets/project-4.svg" width="100%" alt="Project 04, Reddit Redefine: a terminal-style cyber brutalist redesign of Reddit in plain HTML, CSS and JavaScript."/></a>
-<p align="center"><sub><a href="https://reddit-redefine.vercel.app"><b>OPEN LIVE ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/Harishanandan07/reddit_redefine"><b>SOURCE</b></a></sub></p>
+<p align="center"><a href="https://reddit-redefine.vercel.app"><img src="assets/btn-live.svg" height="40" alt="Open live demo"/></a>&nbsp;&nbsp;<a href="https://github.com/Harishanandan07/reddit_redefine"><img src="assets/btn-source.svg" height="40" alt="Source code"/></a></p>
 
-<p align="center"><sub><b>MORE PROJECTS</b> &nbsp;·&nbsp; <a href="https://github.com/Harishanandan07/Disk-Scheduling-Simulator">Disk Scheduling Simulator</a> (C, FCFS / SSTF / SCAN) &nbsp;·&nbsp; <a href="https://github.com/Harishanandan07/train-reservation">Train Reservation System</a> (C, linked lists + queues)</sub></p>
+<p align="center">
+  <a href="https://github.com/Harishanandan07/Disk-Scheduling-Simulator"><img src="assets/mini-1.svg" width="49%" alt="Extra 05, Disk Scheduler: FCFS, SSTF and SCAN head-movement simulator in C."/></a>
+  <a href="https://github.com/Harishanandan07/train-reservation"><img src="assets/mini-2.svg" width="49%" alt="Extra 06, Train Reservation: linked lists, FIFO waiting queue and PNR booking in C."/></a>
+</p>
 
 <br/>
 
