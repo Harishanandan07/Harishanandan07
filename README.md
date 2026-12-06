@@ -34,10 +34,6 @@ I work across the whole stack, from **React and TypeScript** on the front end to
 <a href="https://github.com/Harishanandan07/reddit_redefine"><img src="assets/project-4.svg" width="100%" alt="Project 04, Reddit Redefine: a terminal-style cyber brutalist redesign of Reddit in plain HTML, CSS and JavaScript."/></a>
 <p align="center"><a href="https://reddit-redefine.vercel.app"><img src="assets/btn-live.svg" height="40" alt="Open live demo"/></a>&nbsp;&nbsp;<a href="https://github.com/Harishanandan07/reddit_redefine"><img src="assets/btn-source.svg" height="40" alt="Source code"/></a></p>
 
-<p align="center">
-  <a href="https://github.com/Harishanandan07/Disk-Scheduling-Simulator"><img src="assets/mini-1.svg" width="49%" alt="Extra 05, Disk Scheduler: FCFS, SSTF and SCAN head-movement simulator in C."/></a>
-  <a href="https://github.com/Harishanandan07/train-reservation"><img src="assets/mini-2.svg" width="49%" alt="Extra 06, Train Reservation: linked lists, FIFO waiting queue and PNR booking in C."/></a>
-</p>
 
 <br/>
 
