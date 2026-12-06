@@ -29,7 +29,7 @@ I work across the whole stack, from **React and TypeScript** on the front end to
 <p align="center"><a href="https://sentra-tan.vercel.app"><img src="art/btn-live.svg" height="40" alt="Open live demo"/></a>&nbsp;&nbsp;<a href="https://github.com/Harishanandan07/sentra"><img src="art/btn-source.svg" height="40" alt="Source code"/></a></p>
 
 <a href="https://github.com/Harishanandan07/keytosound"><img src="art/project-3.svg" width="100%" alt="Project 03, KeyToSound: turns keystrokes into sound with React and Tone.js, backed by Spring Boot, PostgreSQL and OAuth2."/></a>
-<p align="center"><a href="https://github.com/Harishanandan07/keytosound"><img src="art/btn-source.svg" height="40" alt="Source code"/></a></p>
+<p align="center"><a href="https://keytosound.vercel.app"><img src="art/btn-live.svg" height="40" alt="Open live demo"/></a>&nbsp;&nbsp;<a href="https://github.com/Harishanandan07/keytosound"><img src="art/btn-source.svg" height="40" alt="Source code"/></a></p>
 
 <a href="https://github.com/Harishanandan07/reddit_redefine"><img src="art/project-4.svg" width="100%" alt="Project 04, Reddit Redefine: a terminal-style cyber brutalist redesign of Reddit in plain HTML, CSS and JavaScript."/></a>
 <p align="center"><a href="https://reddit-redefine.vercel.app"><img src="art/btn-live.svg" height="40" alt="Open live demo"/></a>&nbsp;&nbsp;<a href="https://github.com/Harishanandan07/reddit_redefine"><img src="art/btn-source.svg" height="40" alt="Source code"/></a></p>
