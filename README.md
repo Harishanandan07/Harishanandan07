@@ -49,8 +49,7 @@ I work across the stack, from React and TypeScript on the front end to Spring Bo
 <h2 align="center">GitHub Stats</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Harishanandan07&show_icons=true&bg_color=0b0a09&title_color=e8e2d6&text_color=bdb6a8&icon_color=b3121b&border_color=8f877a" height="165" alt="GitHub stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harishanandan07&layout=compact&bg_color=0b0a09&title_color=e8e2d6&text_color=bdb6a8&icon_color=b3121b&border_color=8f877a" height="165" alt="Top languages"/>
+  <img src="https://streak-stats.demolab.com/?user=Harishanandan07&background=0B0A09&border=8F877A&stroke=8F877A&ring=B3121B&fire=FF5A1F&currStreakNum=E8E2D6&sideNums=E8E2D6&currStreakLabel=E8E2D6&sideLabels=BDB6A8&dates=8F877A" width="80%" alt="GitHub contribution streak"/>
 </p>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
