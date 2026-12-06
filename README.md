@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Harish, full-stack developer. Left: Gojo and Sukuna split down the middle. Right: an ink drawing of a haloed figure reading THE LAW, stamped 審判 (judgement)."/>
+  <img src="assets/banner.svg" width="100%" alt="Harish, full-stack developer. Left: an ink drawing of a haloed figure reading THE LAW, stamped 審判 (judgement). Right: Gojo and Sukuna split down the middle."/>
 </p>
 
 <p align="center">
