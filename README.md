@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Harish, full-stack developer. A fire-lit manga panel: the incantation 開 (open) flashes, a flaming arrow ignites and is fired into the name."/>
+  <img src="assets/banner.svg" width="100%" alt="Harish, full-stack developer. A manga panel lit in cursed violet: the incantation 開 (open) flashes, a flaming arrow ignites and is fired into the name."/>
 </p>
 
 <p align="center">
@@ -46,7 +46,7 @@ I work across the whole stack, from **React and TypeScript** on the front end to
 <img src="assets/h-signal.svg" width="100%" alt="肆: GitHub stats"/>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Harishanandan07&background=110A08&border=33211C&stroke=33211C&ring=C8161D&fire=FF5A1F&currStreakNum=F2ECE2&sideNums=F2ECE2&currStreakLabel=F7A072&sideLabels=A3928A&dates=A3928A&date_format=M%20j%5B%2C%20Y%5D" width="72%" alt="GitHub contribution streak"/>
+  <img src="https://streak-stats.demolab.com/?user=Harishanandan07&background=0C0912&border=2A2338&stroke=2A2338&ring=8B5CF6&fire=E11D48&currStreakNum=F1ECF8&sideNums=F1ECF8&currStreakLabel=C4B5FD&sideLabels=8E86A3&dates=8E86A3&date_format=M%20j%5B%2C%20Y%5D" width="72%" alt="GitHub contribution streak"/>
 </p>
 
 <br/>
