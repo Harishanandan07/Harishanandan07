@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Harish, full-stack developer. Two inked panels face off across the name: Sukuna with red cursed energy on the left, Gojo with blue on the right; between them red and blue meet as purple."/>
+  <img src="assets/banner.svg" width="100%" alt="Harish, full-stack developer"/>
 </p>
 
 <p align="center">
