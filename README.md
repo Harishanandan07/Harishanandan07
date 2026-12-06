@@ -3,14 +3,14 @@
 </p>
 
 <p align="center">
-  <img src="assets/status.svg" alt="Currently building: mello STUDIO, 26 creator tools in the browser"/>
+  <img src="assets/status.svg" alt="NOW PLAYING: mello STUDIO - 26 creator tools"/>
 </p>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-<h2 align="center">About Me</h2>
+<img src="assets/h-about.svg" width="100%" alt="About me"/>
 
-<img align="right" src="assets/emblem.svg" width="190" alt="Rune emblem"/>
+<img align="right" src="assets/emblem.svg" width="190" alt="Night shift coder emblem"/>
 
 Hey, I'm **Harish**, a full-stack developer.
 
@@ -22,36 +22,36 @@ I work across the stack, from React and TypeScript on the front end to Spring Bo
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-<h2 align="center">Tech Stack</h2>
+<img src="assets/h-stack.svg" width="100%" alt="Tech stack"/>
 
 <p align="center">
-<img src="https://img.shields.io/badge/TypeScript-0b0a09?style=for-the-badge&logo=typescript&logoColor=e8e2d6" alt="TypeScript"/> <img src="https://img.shields.io/badge/JavaScript-0b0a09?style=for-the-badge&logo=javascript&logoColor=e8e2d6" alt="JavaScript"/> <img src="https://img.shields.io/badge/React-0b0a09?style=for-the-badge&logo=react&logoColor=e8e2d6" alt="React"/> <img src="https://img.shields.io/badge/Vite-0b0a09?style=for-the-badge&logo=vite&logoColor=e8e2d6" alt="Vite"/> <img src="https://img.shields.io/badge/HTML5-0b0a09?style=for-the-badge&logo=html5&logoColor=e8e2d6" alt="HTML5"/> <img src="https://img.shields.io/badge/CSS-0b0a09?style=for-the-badge&logo=css&logoColor=e8e2d6" alt="CSS"/> <img src="https://img.shields.io/badge/Java-0b0a09?style=for-the-badge&logo=openjdk&logoColor=e8e2d6" alt="Java"/> <img src="https://img.shields.io/badge/Spring%20Boot-0b0a09?style=for-the-badge&logo=springboot&logoColor=e8e2d6" alt="Spring Boot"/> <img src="https://img.shields.io/badge/PostgreSQL-0b0a09?style=for-the-badge&logo=postgresql&logoColor=e8e2d6" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/C-0b0a09?style=for-the-badge&logo=c&logoColor=e8e2d6" alt="C"/> <img src="https://img.shields.io/badge/ESP32-0b0a09?style=for-the-badge&logo=espressif&logoColor=e8e2d6" alt="ESP32"/> <img src="https://img.shields.io/badge/Vercel-0b0a09?style=for-the-badge&logo=vercel&logoColor=e8e2d6" alt="Vercel"/> <img src="https://img.shields.io/badge/Git-0b0a09?style=for-the-badge&logo=git&logoColor=e8e2d6" alt="Git"/>
+<img src="https://img.shields.io/badge/TypeScript-14001f?style=for-the-badge&logo=typescript&logoColor=ff2a8a" alt="TypeScript"/> <img src="https://img.shields.io/badge/JavaScript-14001f?style=for-the-badge&logo=javascript&logoColor=ff2a8a" alt="JavaScript"/> <img src="https://img.shields.io/badge/React-14001f?style=for-the-badge&logo=react&logoColor=ff2a8a" alt="React"/> <img src="https://img.shields.io/badge/Vite-14001f?style=for-the-badge&logo=vite&logoColor=ff2a8a" alt="Vite"/> <img src="https://img.shields.io/badge/HTML5-14001f?style=for-the-badge&logo=html5&logoColor=ff2a8a" alt="HTML5"/> <img src="https://img.shields.io/badge/CSS-14001f?style=for-the-badge&logo=css&logoColor=ff2a8a" alt="CSS"/> <img src="https://img.shields.io/badge/Java-14001f?style=for-the-badge&logo=openjdk&logoColor=ff2a8a" alt="Java"/> <img src="https://img.shields.io/badge/Spring%20Boot-14001f?style=for-the-badge&logo=springboot&logoColor=ff2a8a" alt="Spring Boot"/> <img src="https://img.shields.io/badge/PostgreSQL-14001f?style=for-the-badge&logo=postgresql&logoColor=ff2a8a" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/C-14001f?style=for-the-badge&logo=c&logoColor=ff2a8a" alt="C"/> <img src="https://img.shields.io/badge/ESP32-14001f?style=for-the-badge&logo=espressif&logoColor=ff2a8a" alt="ESP32"/> <img src="https://img.shields.io/badge/Vercel-14001f?style=for-the-badge&logo=vercel&logoColor=ff2a8a" alt="Vercel"/> <img src="https://img.shields.io/badge/Git-14001f?style=for-the-badge&logo=git&logoColor=ff2a8a" alt="Git"/>
 </p>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-<h2 align="center">Projects</h2>
+<img src="assets/h-levels.svg" width="100%" alt="Projects"/>
 
-<a href="https://github.com/Harishanandan07/mello"><img src="assets/project-1.svg" width="100%" alt="mello STUDIO: 26 free creator tools for thumbnails, cutouts, captions and banners. Runs fully in the browser, with on-device AI background removal."/></a>
-<p align="center"><a href="https://mello-plum.vercel.app">Live demo</a> · <a href="https://github.com/Harishanandan07/mello">Code</a></p>
+<a href="https://github.com/Harishanandan07/mello"><img src="assets/project-1.svg" width="100%" alt="Level 1: mello STUDIO. 26 free creator tools for thumbnails, cutouts, captions and banners. Runs fully in the browser, with on-device AI background removal."/></a>
+<p align="center"><a href="https://mello-plum.vercel.app"><b>&#9654; PLAY (LIVE DEMO)</b></a> &nbsp;·&nbsp; <a href="https://github.com/Harishanandan07/mello"><b>CODE</b></a></p>
 
-<a href="https://github.com/Harishanandan07/sentra"><img src="assets/project-2.svg" width="100%" alt="Sentra: Companion dashboard for a fall-detection wearable built on ESP32 + MPU6050, with caregiver alerts, SOS escalation and a demo mode."/></a>
-<p align="center"><a href="https://sentra-tan.vercel.app">Live demo</a> · <a href="https://github.com/Harishanandan07/sentra">Code</a></p>
+<a href="https://github.com/Harishanandan07/sentra"><img src="assets/project-2.svg" width="100%" alt="Level 2: Sentra. Companion dashboard for a fall-detection wearable built on ESP32 + MPU6050, with caregiver alerts, SOS escalation and a demo mode."/></a>
+<p align="center"><a href="https://sentra-tan.vercel.app"><b>&#9654; PLAY (LIVE DEMO)</b></a> &nbsp;·&nbsp; <a href="https://github.com/Harishanandan07/sentra"><b>CODE</b></a></p>
 
-<a href="https://github.com/Harishanandan07/keytosound"><img src="assets/project-3.svg" width="100%" alt="KeyToSound: Turns keystrokes into sound. React + Tone.js front end with a Spring Boot, PostgreSQL and OAuth2 back end."/></a>
-<p align="center"><a href="https://github.com/Harishanandan07/keytosound">Code</a></p>
+<a href="https://github.com/Harishanandan07/keytosound"><img src="assets/project-3.svg" width="100%" alt="Level 3: KeyToSound. Turns keystrokes into sound. React + Tone.js front end with a Spring Boot, PostgreSQL and OAuth2 back end."/></a>
+<p align="center"><a href="https://github.com/Harishanandan07/keytosound"><b>CODE</b></a></p>
 
-<a href="https://github.com/Harishanandan07/reddit_redefine"><img src="assets/project-4.svg" width="100%" alt="Reddit Redefine: A high-contrast, terminal-style Cyber Brutalism redesign of Reddit, built with vanilla HTML, CSS and JavaScript."/></a>
-<p align="center"><a href="https://reddit-redefine.vercel.app">Live demo</a> · <a href="https://github.com/Harishanandan07/reddit_redefine">Code</a></p>
+<a href="https://github.com/Harishanandan07/reddit_redefine"><img src="assets/project-4.svg" width="100%" alt="Level 4: Reddit Redefine. A high-contrast, terminal-style Cyber Brutalism redesign of Reddit, built with vanilla HTML, CSS and JavaScript."/></a>
+<p align="center"><a href="https://reddit-redefine.vercel.app"><b>&#9654; PLAY (LIVE DEMO)</b></a> &nbsp;·&nbsp; <a href="https://github.com/Harishanandan07/reddit_redefine"><b>CODE</b></a></p>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-<h2 align="center">GitHub Stats</h2>
+<img src="assets/h-scores.svg" width="100%" alt="GitHub stats"/>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Harishanandan07&background=0B0A09&border=8F877A&stroke=8F877A&ring=B3121B&fire=FF5A1F&currStreakNum=E8E2D6&sideNums=E8E2D6&currStreakLabel=E8E2D6&sideLabels=BDB6A8&dates=8F877A" width="80%" alt="GitHub contribution streak"/>
+  <img src="https://streak-stats.demolab.com/?user=Harishanandan07&background=14001F&border=FF2A8A&stroke=2DE2FF&ring=FF2A8A&fire=FFE14A&currStreakNum=FFFFFF&sideNums=2DE2FF&currStreakLabel=FFE14A&sideLabels=FF3FD2&dates=B9A6D9" width="80%" alt="GitHub contribution streak"/>
 </p>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-<p align="center"><i>The cycle ends here. We must be better.</i></p>
+<p align="center"><b><i>Every bug is a level. Clear the floor.</i></b></p>
