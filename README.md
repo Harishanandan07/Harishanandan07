@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Harish, full-stack sorcerer"/>
+  <img src="assets/banner.svg" width="100%" alt="Harish, full-stack developer"/>
 </p>
 
 <p align="center">
