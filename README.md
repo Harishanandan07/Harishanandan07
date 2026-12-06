@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Harish, full-stack developer. A manga panel lit in cursed violet: the incantation 開 (open) flashes, a flaming arrow ignites and is fired into the name."/>
+  <img src="assets/banner.svg" width="100%" alt="Harish, full-stack developer. A black-and-white manga panel of Fuga: the incantation 開 (open) flashes, the arrow catches red fire and is shot into the name."/>
 </p>
 
 <p align="center">
