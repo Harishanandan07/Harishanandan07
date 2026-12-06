@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Harish, full-stack developer"/>
+  <img src="assets/banner.svg" width="100%" alt="Harish, full-stack developer. An ink drawing of a haloed figure reading THE LAW, on a torn paper panel stamped 審判 (judgement)."/>
 </p>
 
 <p align="center">
