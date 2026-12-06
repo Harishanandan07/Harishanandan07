@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Harish, full-stack developer. A pixel-art sorcerer charges a purple orb and fires it at the name."/>
+  <img src="assets/banner.svg" width="100%" alt="Harish, full-stack developer. An inked manga panel: the incantation 開 (open) flashes, a flaming arrow ignites and is fired into the name."/>
 </p>
 
 <p align="center">
