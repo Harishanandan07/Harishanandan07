@@ -34,7 +34,7 @@ I work across the whole stack, from **React and TypeScript** on the front end to
 <a href="https://github.com/Harishanandan07/reddit_redefine"><img src="art/project-4.svg" width="100%" alt="Project 04, Reddit Redefine: a terminal-style cyber brutalist redesign of Reddit in plain HTML, CSS and JavaScript."/></a>
 <p align="center"><a href="https://reddit-redefine.vercel.app"><img src="art/btn-live.svg" height="40" alt="Open live demo"/></a>&nbsp;&nbsp;<a href="https://github.com/Harishanandan07/reddit_redefine"><img src="art/btn-source.svg" height="40" alt="Source code"/></a></p>
 
-<a href="https://github.com/Harishanandan07/buddy"><img src="art/project-5.svg" width="100%" alt="Project 05, Buddy: four tiny web apps for college students with pixel mascots, including an AI lab viva coach built on Claude."/></a>
+<a href="https://github.com/Harishanandan07/buddy"><img src="art/project-5.svg?v=2" width="100%" alt="Project 05, Buddy: four tiny web apps for college students with pixel mascots, including an AI lab viva coach built on Claude."/></a>
 <p align="center"><a href="https://buddy-site-amber.vercel.app"><img src="art/btn-live.svg" height="40" alt="Open live demo"/></a>&nbsp;&nbsp;<a href="https://github.com/Harishanandan07/buddy"><img src="art/btn-source.svg" height="40" alt="Source code"/></a></p>
 
 
