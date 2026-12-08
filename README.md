@@ -2,9 +2,6 @@
   <img src="art/banner.svg?v=4" width="100%" alt="Harish, full-stack developer" />
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Courier+Prime&weight=700&size=20&duration=3000&pause=1000&color=F2F0EC&center=true&vCenter=true&width=620&height=40&lines=Full-Stack+Developer;Creator+tools%2C+IoT+dashboards+and+bold+interfaces" alt="Full-Stack Developer. Creator tools, IoT dashboards and bold interfaces." />
-</p>
 
 ---
 
