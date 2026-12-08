@@ -9,11 +9,9 @@
 
 <img align="right" width="180" src="art/portrait.svg" alt="Harish, full-stack developer" />
 
-Hey, I'm **Harish**, a full-stack developer.
+Hey, I'm **Harish**. I build web tools and small apps, with AI as my coding partner.
 
-I build things people can actually open and use: creator tools that run entirely in the browser, dashboards for IoT hardware, and interfaces with a strong point of view.
-
-I work across the whole stack, from **React and TypeScript** on the front end to **Spring Boot and PostgreSQL** behind it, down to **C and ESP32** firmware on the metal.
+I like making things people actually use, and I'm always picking up whatever looks interesting next.
 
 <br clear="right"/>
 
@@ -22,15 +20,15 @@ I work across the whole stack, from **React and TypeScript** on the front end to
 <h2 align="center">Projects</h2>
 
 <p align="center">
-  <a href="https://github.com/Harishanandan07/mello"><img src="art/project-1.svg?v=4" width="100%" alt="mello STUDIO: 26 free creator tools for thumbnails, cutouts, captions and banners, running fully in the browser with on-device AI cutouts." /></a>
+  <a href="https://github.com/Harishanandan07/mello"><img src="art/project-1.svg?v=5" width="100%" alt="mello STUDIO: 26 free creator tools for thumbnails, cutouts, captions and banners, running fully in the browser with on-device AI cutouts." /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Harishanandan07/reddit_redefine"><img src="art/project-4.svg?v=4" width="100%" alt="Reddit Redefine: a terminal-style cyber brutalist redesign of Reddit in plain HTML, CSS and JavaScript." /></a>
+  <a href="https://github.com/Harishanandan07/reddit_redefine"><img src="art/project-4.svg?v=5" width="100%" alt="Reddit Redefine: a terminal-style cyber brutalist redesign of Reddit in plain HTML, CSS and JavaScript." /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Harishanandan07/buddy"><img src="art/project-5.svg?v=4" width="100%" alt="Buddy: four tiny web apps for college students with pixel mascots, including an AI lab viva coach built on Claude." /></a>
+  <a href="https://github.com/Harishanandan07/buddy"><img src="art/project-5.svg?v=5" width="100%" alt="Buddy: four tiny web apps for college students with pixel mascots, including an AI lab viva coach built on Claude." /></a>
 </p>
 
 ---
