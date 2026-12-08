@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="art/banner.svg" width="100%" alt="Harish, full-stack developer" />
+  <img src="art/banner.svg?v=4" width="100%" alt="Harish, full-stack developer" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Courier+Prime&weight=700&size=20&duration=3000&pause=1000&color=C4B5FD&center=true&vCenter=true&width=620&height=40&lines=Full-Stack+Developer;Creator+tools%2C+IoT+dashboards+and+bold+interfaces" alt="Full-Stack Developer. Creator tools, IoT dashboards and bold interfaces." />
+  <img src="https://readme-typing-svg.demolab.com/?font=Courier+Prime&weight=700&size=20&duration=3000&pause=1000&color=F2F0EC&center=true&vCenter=true&width=620&height=40&lines=Full-Stack+Developer;Creator+tools%2C+IoT+dashboards+and+bold+interfaces" alt="Full-Stack Developer. Creator tools, IoT dashboards and bold interfaces." />
 </p>
 
 ---
@@ -25,15 +25,15 @@ I work across the whole stack, from **React and TypeScript** on the front end to
 <h2 align="center">Projects</h2>
 
 <p align="center">
-  <a href="https://github.com/Harishanandan07/mello"><img src="art/project-1.svg?v=3" width="100%" alt="mello STUDIO: 26 free creator tools for thumbnails, cutouts, captions and banners, running fully in the browser with on-device AI cutouts." /></a>
+  <a href="https://github.com/Harishanandan07/mello"><img src="art/project-1.svg?v=4" width="100%" alt="mello STUDIO: 26 free creator tools for thumbnails, cutouts, captions and banners, running fully in the browser with on-device AI cutouts." /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Harishanandan07/reddit_redefine"><img src="art/project-4.svg?v=3" width="100%" alt="Reddit Redefine: a terminal-style cyber brutalist redesign of Reddit in plain HTML, CSS and JavaScript." /></a>
+  <a href="https://github.com/Harishanandan07/reddit_redefine"><img src="art/project-4.svg?v=4" width="100%" alt="Reddit Redefine: a terminal-style cyber brutalist redesign of Reddit in plain HTML, CSS and JavaScript." /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Harishanandan07/buddy"><img src="art/project-5.svg?v=3" width="100%" alt="Buddy: four tiny web apps for college students with pixel mascots, including an AI lab viva coach built on Claude." /></a>
+  <a href="https://github.com/Harishanandan07/buddy"><img src="art/project-5.svg?v=4" width="100%" alt="Buddy: four tiny web apps for college students with pixel mascots, including an AI lab viva coach built on Claude." /></a>
 </p>
 
 ---
@@ -60,9 +60,9 @@ I work across the whole stack, from **React and TypeScript** on the front end to
 <h2 align="center">GitHub Stats</h2>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Harishanandan07&background=0C0912&border=2A2338&stroke=2A2338&ring=8B5CF6&fire=E11D48&currStreakNum=F1ECF8&sideNums=F1ECF8&currStreakLabel=C4B5FD&sideLabels=8E86A3&dates=8E86A3&border_radius=6" height="150" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com/?user=Harishanandan07&background=0B0B0B&border=2A2626&stroke=2A2626&ring=E0262F&fire=E0262F&currStreakNum=F2F0EC&sideNums=F2F0EC&currStreakLabel=E0262F&sideLabels=8A8484&dates=8A8484&border_radius=6" height="150" alt="GitHub streak" />
 </p>
 
 <p align="center">
-  <img src="art/colophon.svg" width="100%" alt="Every bug is a curse. Exorcise it." />
+  <img src="art/colophon.svg?v=4" width="100%" alt="Every bug is a curse. Exorcise it." />
 </p>
