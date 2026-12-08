@@ -18,13 +18,13 @@ I work across the whole stack, from **React and TypeScript** on the front end to
 
 <br clear="right"/>
 
-<img src="art/h-work.svg" width="100%" alt="弐: Projects"/>
+<img src="art/h-work.svg?v=3" width="100%" alt="弐: Projects"/>
 
-<a href="https://github.com/Harishanandan07/mello"><img src="art/project-1.svg" width="100%" alt="Project 01, mello STUDIO: 26 free creator tools for thumbnails, cutouts, captions and banners, running fully in the browser with on-device AI cutouts."/></a>
+<a href="https://github.com/Harishanandan07/mello"><img src="art/project-1.svg?v=3" width="100%" alt="Project 01, mello STUDIO: 26 free creator tools for thumbnails, cutouts, captions and banners, running fully in the browser with on-device AI cutouts."/></a>
 
-<a href="https://github.com/Harishanandan07/reddit_redefine"><img src="art/project-4.svg" width="100%" alt="Project 04, Reddit Redefine: a terminal-style cyber brutalist redesign of Reddit in plain HTML, CSS and JavaScript."/></a>
+<a href="https://github.com/Harishanandan07/reddit_redefine"><img src="art/project-4.svg?v=3" width="100%" alt="Project 02, Reddit Redefine: a terminal-style cyber brutalist redesign of Reddit in plain HTML, CSS and JavaScript."/></a>
 
-<a href="https://github.com/Harishanandan07/buddy"><img src="art/project-5.svg?v=2" width="100%" alt="Project 05, Buddy: four tiny web apps for college students with pixel mascots, including an AI lab viva coach built on Claude."/></a>
+<a href="https://github.com/Harishanandan07/buddy"><img src="art/project-5.svg?v=3" width="100%" alt="Project 03, Buddy: four tiny web apps for college students with pixel mascots, including an AI lab viva coach built on Claude."/></a>
 
 <img src="art/h-stack.svg" width="100%" alt="参: Tech stack"/>
 
