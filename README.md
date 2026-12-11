@@ -48,6 +48,7 @@ I like making things people actually use, and I'm always picking up whatever loo
 
 <p align="center">
   <a href="https://github.com/Harishanandan07"><img src="https://skillicons.dev/icons?i=github&theme=dark" height="45" alt="GitHub" /></a>
+  <a href="https://harishanandan07githubio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0B0B0B?style=for-the-badge&logo=googlechrome&logoColor=E0262F" height="45" alt="Portfolio" /></a>
 </p>
 
 ---
