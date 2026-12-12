@@ -3,3 +3,6 @@ fonts/
 preview.html
 .claude/
 __pycache__/
+
+# full-size source pictures stay local; only graded crops are committed
+art/source/orig-*
