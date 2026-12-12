@@ -1,13 +1,10 @@
 <p align="center">
-  <img src="art/banner-v8.svg" width="100%" alt="Harish, full-stack developer" />
+  <img src="art/banner-v9.svg" width="100%" alt="Harish, full-stack developer" />
 </p>
-
-
----
 
 <h2 align="center">About Me</h2>
 
-<img align="right" width="180" src="art/portrait-v7.svg" alt="Harish, full-stack developer" />
+<img align="right" width="180" src="art/portrait-v9.svg" alt="Harish, full-stack developer" />
 
 Hey, I'm **Harish**. I build web tools and small apps, with AI as my coding partner.
 
@@ -15,23 +12,19 @@ I like making things people actually use, and I'm always picking up whatever loo
 
 <br clear="right"/>
 
----
-
 <h2 align="center">Projects</h2>
 
 <p align="center">
-  <a href="https://github.com/Harishanandan07/mello"><img src="art/project-1-v7.svg" width="100%" alt="mello STUDIO: 26 free creator tools for thumbnails, cutouts, captions and banners, running fully in the browser with on-device AI cutouts." /></a>
+  <a href="https://github.com/Harishanandan07/mello"><img src="art/project-1-v9.svg" width="100%" alt="mello STUDIO: 26 free creator tools for thumbnails, cutouts, captions and banners, running fully in the browser with on-device AI cutouts." /></a>
 </p>
-
+<br/>
 <p align="center">
-  <a href="https://github.com/Harishanandan07/reddit_redefine"><img src="art/project-4-v7.svg" width="100%" alt="Reddit Redefine: a terminal-style cyber brutalist redesign of Reddit in plain HTML, CSS and JavaScript." /></a>
+  <a href="https://github.com/Harishanandan07/reddit_redefine"><img src="art/project-4-v9.svg" width="100%" alt="Reddit Redefine: a terminal-style cyber brutalist redesign of Reddit in plain HTML, CSS and JavaScript." /></a>
 </p>
-
+<br/>
 <p align="center">
-  <a href="https://github.com/Harishanandan07/buddy"><img src="art/project-5-v7.svg" width="100%" alt="Buddy: four tiny web apps for college students with pixel mascots, including an AI lab viva coach built on Claude." /></a>
+  <a href="https://github.com/Harishanandan07/buddy"><img src="art/project-5-v9.svg" width="100%" alt="Buddy: four tiny web apps for college students with pixel mascots, including an AI lab viva coach built on Claude." /></a>
 </p>
-
----
 
 <h2 align="center">Tech Stack</h2>
 
@@ -42,25 +35,21 @@ I like making things people actually use, and I'm always picking up whatever loo
   <sub>Also: ESP32 · Tone.js · OAuth2 · Canvas · WebAssembly</sub>
 </p>
 
----
-
 <h2 align="center">Connect</h2>
 
 <p align="center">
   <a href="https://github.com/Harishanandan07"><img src="https://skillicons.dev/icons?i=github&theme=dark" height="45" alt="GitHub" /></a>
-  <a href="https://harishanandan07githubio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0B0B0B?style=for-the-badge&logo=googlechrome&logoColor=E0262F" height="45" alt="Portfolio" /></a>
+  <a href="https://harishanandan07githubio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0A0908?style=for-the-badge&logo=googlechrome&logoColor=E8442F" height="45" alt="Portfolio" /></a>
 </p>
-
----
 
 <h2 align="center">GitHub Stats</h2>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Harishanandan07&background=0B0B0B&border=2A2626&stroke=2A2626&ring=E0262F&fire=E0262F&currStreakNum=F2F0EC&sideNums=F2F0EC&currStreakLabel=E0262F&sideLabels=8A8484&dates=8A8484&border_radius=6" height="150" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com/?user=Harishanandan07&background=0A0908&border=2A2522&stroke=2A2522&ring=E8442F&fire=E8442F&currStreakNum=F3EBDD&sideNums=F3EBDD&currStreakLabel=D4AF37&sideLabels=A0958A&dates=A0958A&border_radius=6" height="150" alt="GitHub streak" />
 </p>
 
 <p align="center">
-  <img src="art/colophon.svg?v=4" width="100%" alt="Every bug is a curse. Exorcise it." />
+  <img src="art/colophon-v9.svg" width="100%" alt="Every bug is a curse. Exorcise it." />
 </p>
 
 <p align="center"><sub>Art: red samurai by shugyosha (#shugyoshaarts) · Sekiro © FromSoftware / Activision</sub></p>

@@ -36,15 +36,16 @@ def crop(file, box, size):
 # banner: keep the brush art's own red and black, add a touch of grain
 banner = crop("orig-left.jpg", (0, 0, 735, 618), (600, 504))
 banner = ImageChops.overlay(banner, Image.merge("RGB", [noise(banner.size, 22, 1)] * 3))
+banner = ImageChops.multiply(banner, Image.new("RGB", banner.size, "#f3ebdd"))  # paper white -> bone
 banner.save(src / "banner.jpg", quality=86, optimize=True)
 
 # portrait: Sekiro, photocopied, with the warm (sword glow, armour trim) parts pushed to blood red
 im = crop("orig-sekiro.jpg", (60, 0, 736, 676), (704, 704))
-bw = ImageOps.colorize(xerox(im, 1.05, 1.45, 3), black="#050404", white="#efe9e4")
+bw = ImageOps.colorize(xerox(im, 0.8, 1.35, 3), black="#050404", white="#f3ebdd")  # brighter, washi paper
 r, g, b = im.split()
 warm = ImageChops.subtract(r, b).point(lambda v: 0 if v < 85 else min(255, (v - 85) * 4))
 warm = warm.filter(ImageFilter.GaussianBlur(1.2))
-red = Image.new("RGB", im.size, "#b3102a")
+red = Image.new("RGB", im.size, "#e8442f")  # the cards' red
 portrait = Image.composite(ImageChops.multiply(bw, red).point(lambda v: min(255, int(v * 1.25))), bw, warm)
 portrait.save(src / "portrait.jpg", quality=84, optimize=True)
 
