@@ -1,5 +1,9 @@
 """Swap the README pictures and resize the cards, starting from the committed design.
 
+Output files carry a -vN suffix: GitHub serves README images from a cache that ignores
+?v= query strings, so a changed image needs a new file name to show up. Bump the suffix
+(here and in README.md) when you change them again.
+
 Run: python tools/tint.py && python tools/restyle.py
 Reads the cards as they are on origin/main (so it can be re-run safely) and writes art/:
   banner.svg     1280x320 -> 1200x400, red samurai added where the faded 匠 kanji was
@@ -65,19 +69,19 @@ s = sub1(
     s,
 )
 s = resize(s, 1280, 320, 1200, 400, "#070707")
-(art / "banner.svg").write_text(s, encoding="utf-8")
+(art / "banner-v7.svg").write_text(s, encoding="utf-8")
 
 # --- portrait --------------------------------------------------------------------------
 s = original("portrait.svg")
 s = sub1(r'<image [^>]*x="34" y="74" width="352" height="352"[^>]*/>',
          f'<image href="{jpg("portrait")}" x="34" y="74" width="352" height="352" preserveAspectRatio="xMidYMid slice"/>', s)
 s = resize(s, 420, 600, 340, 440, "#060409")
-(art / "portrait.svg").write_text(s, encoding="utf-8")
+(art / "portrait-v7.svg").write_text(s, encoding="utf-8")
 
 # --- project cards ---------------------------------------------------------------------
 for n in (1, 4, 5):
     s = original(f"project-{n}.svg")
     s = resize(s, 1280, 304, 1000, 244, "#070707")
-    (art / f"project-{n}.svg").write_text(s, encoding="utf-8")
+    (art / f"project-{n}-v7.svg").write_text(s, encoding="utf-8")
 
 print("banner, portrait and project 1/4/5 rewritten")
