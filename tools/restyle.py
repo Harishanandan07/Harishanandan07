@@ -2,8 +2,8 @@
 
 Run: python tools/tint.py && python tools/restyle.py
 Reads the original cards from commit 0c668e8 (so it can be re-run safely) and writes art/:
-  banner     1280x320 -> 1200x400, red samurai where the faded 匠 kanji was
-  portrait    420x600 ->  340x440, Sekiro, samurai wording (tools/glyphs.json)
+  banner     1280x320 -> 1200x400, faded 匠 kanji kept
+  portrait    420x600 ->  340x440, original Sukuna picture and wording
   project-1/4/5  1280x304 -> 1000x244, red-outlined tilted kanji, brush mark under the title
   colophon   red brush stroke instead of the soft white glow
 The extra room comes from widening the canvas (background colour filled in), so no
@@ -22,10 +22,9 @@ from pathlib import Path
 root = Path(__file__).resolve().parent.parent
 art = root / "art"
 BASE = "0c668e8"  # last commit with the original, unmodified cards
-V = "v9"
+V = "v10"
 RED = "#e0262f"
 BONE = "#f2f0ec"
-GLYPHS = json.loads((root / "tools" / "glyphs.json").read_text(encoding="utf-8"))
 
 
 def original(name):
@@ -128,17 +127,7 @@ def finish(s):
 
 # --- banner ----------------------------------------------------------------------------
 s = _banner
-s = sub1(r'(?s)<g class="breathe">.*?</g>', "", s)  # the faded 匠 kanji
-x, y, w, h = 915, 56, 300, 242
-s = rep1(
-    s,
-    '<rect x="36" y="24" width="1208" height="272" fill="none" stroke="#2a2626" stroke-width="1"/>',
-    f'''<clipPath id="pic"><rect x="{x}" y="{y}" width="{w}" height="{h}"/></clipPath>
-<g clip-path="url(#pic)"><image href="{jpg("banner")}" x="{x}" y="{y}" width="{w}" height="{h}" preserveAspectRatio="xMidYMid slice"/>
-<rect x="{x + 5}" y="{y + 5}" width="{w - 10}" height="{h - 10}" fill="none" stroke="#070707" stroke-width="1.5" opacity="0.7"/></g>
-<rect x="{x - 2}" y="{y - 2}" width="{w + 4}" height="{h + 4}" fill="none" stroke="{BONE}" stroke-width="3" filter="url(#rough)"/>
-<rect x="36" y="24" width="1208" height="272" fill="none" stroke="#2a2626" stroke-width="1"/>''',
-)
+# the faded 匠 kanji stays; no picture in the banner
 # grow the frame into the 1200x400 height; top row up, GitHub link down under the picture,
 # the stack line stays right under FULL-STACK DEVELOPER
 s = s.replace('x="36" y="24" width="1208" height="272"', 'x="36" y="-14" width="1208" height="350"')
@@ -161,12 +150,7 @@ s = resize(s, 1280, 320, 1200, 400, "#070707")
 
 # --- portrait --------------------------------------------------------------------------
 s = original("portrait.svg")
-s = sub1(r'<image [^>]*x="34" y="74" width="352" height="352"[^>]*/>',
-         f'<image href="{jpg("portrait")}" x="34" y="74" width="352" height="352" preserveAspectRatio="xMidYMid slice"/>', s)
-p = big_paths(s)
-# 0 SORCERER FILE, 2+3 特級 seal, 7 GRADE · SPECIAL  ->  SAMURAI FILE, 侍, CLASS · RONIN
-s = s.replace(p[7].group(1), GLYPHS["rank"]).replace(p[3].group(1), "").replace(p[2].group(1), GLYPHS["seal"]).replace(p[0].group(1), GLYPHS["file"])
-s = s.replace('<path d="" fill="#ff2a3d"/>', "")
+# the original Sukuna picture and wording stay
 # one red, bone instead of pink
 for a in ("#ff2a3d", "#b0101c"):
     s = s.replace(a, RED)

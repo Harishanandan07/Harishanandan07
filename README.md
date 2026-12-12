@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="art/banner-v9.svg" width="100%" alt="Harish, full-stack developer" />
+  <img src="art/banner-v10.svg" width="100%" alt="Harish, full-stack developer" />
 </p>
 
 <h2 align="center">About Me</h2>
 
-<img align="right" width="180" src="art/portrait-v9.svg" alt="Harish, full-stack developer" />
+<img align="right" width="180" src="art/portrait-v10.svg" alt="Harish, full-stack developer" />
 
 Hey, I'm **Harish**. I build web tools and small apps, with AI as my coding partner.
 
@@ -15,15 +15,15 @@ I like making things people actually use, and I'm always picking up whatever loo
 <h2 align="center">Projects</h2>
 
 <p align="center">
-  <a href="https://github.com/Harishanandan07/mello"><img src="art/project-1-v9.svg" width="100%" alt="mello STUDIO: 26 free creator tools for thumbnails, cutouts, captions and banners, running fully in the browser with on-device AI cutouts." /></a>
+  <a href="https://github.com/Harishanandan07/mello"><img src="art/project-1-v10.svg" width="100%" alt="mello STUDIO: 26 free creator tools for thumbnails, cutouts, captions and banners, running fully in the browser with on-device AI cutouts." /></a>
 </p>
 <br/>
 <p align="center">
-  <a href="https://github.com/Harishanandan07/reddit_redefine"><img src="art/project-4-v9.svg" width="100%" alt="Reddit Redefine: a terminal-style cyber brutalist redesign of Reddit in plain HTML, CSS and JavaScript." /></a>
+  <a href="https://github.com/Harishanandan07/reddit_redefine"><img src="art/project-4-v10.svg" width="100%" alt="Reddit Redefine: a terminal-style cyber brutalist redesign of Reddit in plain HTML, CSS and JavaScript." /></a>
 </p>
 <br/>
 <p align="center">
-  <a href="https://github.com/Harishanandan07/buddy"><img src="art/project-5-v9.svg" width="100%" alt="Buddy: four tiny web apps for college students with pixel mascots, including an AI lab viva coach built on Claude." /></a>
+  <a href="https://github.com/Harishanandan07/buddy"><img src="art/project-5-v10.svg" width="100%" alt="Buddy: four tiny web apps for college students with pixel mascots, including an AI lab viva coach built on Claude." /></a>
 </p>
 
 <h2 align="center">Tech Stack</h2>
@@ -49,7 +49,6 @@ I like making things people actually use, and I'm always picking up whatever loo
 </p>
 
 <p align="center">
-  <img src="art/colophon-v9.svg" width="100%" alt="Every bug is a curse. Exorcise it." />
+  <img src="art/colophon-v10.svg" width="100%" alt="Every bug is a curse. Exorcise it." />
 </p>
 
-<p align="center"><sub>Art: red samurai by shugyosha (#shugyoshaarts) · Sekiro © FromSoftware / Activision</sub></p>
