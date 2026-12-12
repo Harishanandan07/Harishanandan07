@@ -5,7 +5,7 @@ Output files carry a -vN suffix: GitHub serves README images from a cache that i
 (here and in README.md) when you change them again.
 
 Run: python tools/tint.py && python tools/restyle.py
-Reads the cards as they are on origin/main (so it can be re-run safely) and writes art/:
+Reads the original cards from commit 0c668e8 (so it can be re-run safely) and writes art/:
   banner.svg     1280x320 -> 1200x400, red samurai added where the faded 匠 kanji was
   portrait.svg    420x600 ->  340x440, picture swapped for Sekiro
   project-1/4/5  1280x304 -> 1000x244
@@ -19,7 +19,7 @@ from pathlib import Path
 
 root = Path(__file__).resolve().parent.parent
 art = root / "art"
-BASE = "origin/main"
+BASE = "0c668e8"  # last commit with the original, unmodified cards
 
 
 def original(name):
@@ -58,7 +58,7 @@ s = original("banner.svg")
 # drop the faded 匠 kanji
 s = sub1(r'(?s)<g class="breathe">.*?</g>', "", s, count=1) if '<g class="breathe">' in s else s
 # the red samurai, in a rough frame, where the kanji was
-x, y, w, h = 950, 84, 250, 168
+x, y, w, h = 915, 44, 300, 252
 s = sub1(
     r'(<rect x="36" y="24" width="1208" height="272" fill="none" stroke="#2a2626" stroke-width="1"/>)',
     rf'''<clipPath id="pic"><rect x="{x}" y="{y}" width="{w}" height="{h}"/></clipPath>
@@ -68,8 +68,16 @@ s = sub1(
 \1''',
     s,
 )
+# use the extra height of the 1200x400 card: grow the frame, push the top and bottom
+# text rows outwards, which leaves room for a bigger picture
+s = s.replace('x="36" y="24" width="1208" height="272"', 'x="36" y="-14" width="1208" height="350"')
+for a, b in (("M36 38V24H50", "M36 0V-14H50"), ("M1244 38V24H1230", "M1244 0V-14H1230"),
+             ("M36 282V296H50", "M36 322V336H50"), ("M1244 282V296H1230", "M1244 322V336H1230")):
+    s = sub1(re.escape(a), b, s)
+s = re.sub(r'(<text x="\d+") y="66"', r'\1 y="26"', s)
+s = re.sub(r'(<text x="\d+") y="274"', r'\1 y="314"', s)
 s = resize(s, 1280, 320, 1200, 400, "#070707")
-(art / "banner-v7.svg").write_text(s, encoding="utf-8")
+(art / "banner-v8.svg").write_text(s, encoding="utf-8")
 
 # --- portrait --------------------------------------------------------------------------
 s = original("portrait.svg")

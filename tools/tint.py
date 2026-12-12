@@ -34,7 +34,7 @@ def crop(file, box, size):
 
 
 # banner: keep the brush art's own red and black, add a touch of grain
-banner = crop("orig-left.jpg", (0, 0, 735, 670), (540, 492))
+banner = crop("orig-left.jpg", (0, 0, 735, 618), (600, 504))
 banner = ImageChops.overlay(banner, Image.merge("RGB", [noise(banner.size, 22, 1)] * 3))
 banner.save(src / "banner.jpg", quality=86, optimize=True)
 
