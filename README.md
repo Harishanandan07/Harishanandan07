@@ -9,10 +9,10 @@ Hey, I'm **Harish**. I build web tools and small apps, with AI as my coding part
 <a href="https://github.com/Harishanandan07/patchpilot"><img src="art/pipeline-ink.svg" width="100%" alt="AI bug-fixing pipeline: BugForge makes the bug, PatchPilot fixes it, Kage runs the tests in a sandbox, Mission Control shows it live." /></a>
 
 <p align="center">
-  <a href="https://mello-plum.vercel.app"><img src="art/card-mello.svg" width="49%" alt="mello STUDIO: 26 creator tools, zero uploads" /></a>
-  <a href="https://sentra-tan.vercel.app"><img src="art/card-sentra.svg" width="49%" alt="SENTRA: fall-detection band and caregiver dashboard" /></a>
-  <a href="https://buddy-site-amber.vercel.app"><img src="art/card-buddy.svg" width="49%" alt="Buddy: four small tools for college" /></a>
-  <a href="https://reddit-redefine.vercel.app"><img src="art/card-reddit.svg" width="49%" alt="Reddit Redefine: top 10 at the REDEFINE Designathon, VIT Chennai" /></a>
+  <a href="https://mello-plum.vercel.app"><img src="art/app-mello.svg" width="49%" alt="mello STUDIO: 26 creator tools that run in your browser" /></a>
+  <a href="https://sentra-tan.vercel.app"><img src="art/app-sentra.svg" width="49%" alt="SENTRA: fall-detection band and caregiver dashboard" /></a>
+  <a href="https://buddy-site-amber.vercel.app"><img src="art/app-buddy.svg" width="49%" alt="Buddy: four small tools for college" /></a>
+  <a href="https://reddit-redefine.vercel.app"><img src="art/app-reddit.svg" width="49%" alt="Reddit Redefine: top 10 at the REDEFINE Designathon, VIT Chennai" /></a>
 </p>
 
 The four cards open the live apps.
