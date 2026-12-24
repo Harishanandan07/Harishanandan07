@@ -1,64 +1,26 @@
-<p align="center">
-  <img src="art/banner.svg?v=4" width="100%" alt="Harish, full-stack developer" />
-</p>
+<a href="https://harishanandan07githubio.vercel.app"><img src="art/hero.svg" width="100%" alt="Harish, full-stack developer. B.Tech CSE, SRM Ramapuram." /></a>
 
+Hey, I'm **Harish**. I build web tools and small apps, with AI as my coding partner. I like making things people actually use, and I'm open to internships and collaborations.
 
----
+**[See my 3D portfolio](https://harishanandan07githubio.vercel.app)** &nbsp;·&nbsp; [Resume](https://harishanandan07githubio.vercel.app/resume.pdf)
 
-<h2 align="center">About Me</h2>
+<h3><img src="art/head-projects.svg" width="100%" alt="Projects" /></h3>
 
-<img align="right" width="180" src="art/portrait.svg" alt="Harish, full-stack developer" />
-
-Hey, I'm **Harish**. I build web tools and small apps, with AI as my coding partner.
-
-I like making things people actually use, and I'm always picking up whatever looks interesting next.
-
-<br clear="right"/>
-
----
-
-<h2 align="center">Projects</h2>
+<a href="https://github.com/Harishanandan07/patchpilot"><img src="art/pipeline-ink.svg" width="100%" alt="AI bug-fixing pipeline: BugForge makes the bug, PatchPilot fixes it, Kage runs the tests in a sandbox, Mission Control shows it live." /></a>
 
 <p align="center">
-  <a href="https://github.com/Harishanandan07/mello"><img src="art/project-1.svg?v=5" width="100%" alt="mello STUDIO: 26 free creator tools for thumbnails, cutouts, captions and banners, running fully in the browser with on-device AI cutouts." /></a>
+  <a href="https://mello-plum.vercel.app"><img src="art/card-mello.svg" width="49%" alt="mello STUDIO: 26 creator tools, zero uploads" /></a>
+  <a href="https://sentra-tan.vercel.app"><img src="art/card-sentra.svg" width="49%" alt="SENTRA: fall-detection band and caregiver dashboard" /></a>
+  <a href="https://buddy-site-amber.vercel.app"><img src="art/card-buddy.svg" width="49%" alt="Buddy: four small tools for college" /></a>
+  <a href="https://reddit-redefine.vercel.app"><img src="art/card-reddit.svg" width="49%" alt="Reddit Redefine: top 10 at the REDEFINE Designathon, VIT Chennai" /></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/Harishanandan07/reddit_redefine"><img src="art/project-4.svg?v=5" width="100%" alt="Reddit Redefine: a terminal-style cyber brutalist redesign of Reddit in plain HTML, CSS and JavaScript." /></a>
-</p>
+The four cards open the live apps.
 
-<p align="center">
-  <a href="https://github.com/Harishanandan07/buddy"><img src="art/project-5.svg?v=5" width="100%" alt="Buddy: four tiny web apps for college students with pixel mascots, including an AI lab viva coach built on Claude." /></a>
-</p>
+**Code:** [PatchPilot](https://github.com/Harishanandan07/patchpilot) · [Kage](https://github.com/Harishanandan07/kage) · [BugForge](https://github.com/Harishanandan07/bugforge) · [Mission Control](https://github.com/Harishanandan07/mission-control) · [mello](https://github.com/Harishanandan07/mello) · [SENTRA](https://github.com/Harishanandan07/sentra) · [Buddy](https://github.com/Harishanandan07/buddy) · [Reddit Redefine](https://github.com/Harishanandan07/reddit_redefine)
 
----
+<h3><img src="art/head-stack.svg" width="100%" alt="Tech stack" /></h3>
 
-<h2 align="center">Tech Stack</h2>
+<img src="art/stack-ink.svg" width="100%" alt="TypeScript, JavaScript, React, Vite, HTML, CSS, Java, Spring Boot, PostgreSQL, Python, C, ESP32, Git and Vercel" />
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,vite,html,css,java,spring,postgres,c,git,vercel&theme=dark" alt="TypeScript, JavaScript, React, Vite, HTML5, CSS3, Java, Spring Boot, PostgreSQL, C, Git, Vercel" />
-</p>
-<p align="center">
-  <sub>Also: ESP32 · Tone.js · OAuth2 · Canvas · WebAssembly</sub>
-</p>
-
----
-
-<h2 align="center">Connect</h2>
-
-<p align="center">
-  <a href="https://github.com/Harishanandan07"><img src="https://skillicons.dev/icons?i=github&theme=dark" height="45" alt="GitHub" /></a>
-  <a href="https://harishanandan07githubio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0B0B0B?style=for-the-badge&logo=googlechrome&logoColor=E0262F" height="45" alt="Portfolio" /></a>
-</p>
-
----
-
-<h2 align="center">GitHub Stats</h2>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Harishanandan07&background=0B0B0B&border=2A2626&stroke=2A2626&ring=E0262F&fire=E0262F&currStreakNum=F2F0EC&sideNums=F2F0EC&currStreakLabel=E0262F&sideLabels=8A8484&dates=8A8484&border_radius=6" height="150" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="art/colophon.svg?v=4" width="100%" alt="Every bug is a curse. Exorcise it." />
-</p>
+<img src="art/closing.svg" width="100%" alt="Every bug is a curse. Exorcise it." />
